@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- ★ 親に my_spring_maven を指定 -->
+  <parent>
+    <groupId>com.my.maven</groupId>
+    <artifactId>my_spring_maven</artifactId>
+    <version>0.0.1</version>
+  </parent>
+
+  <groupId>com.my.spring</groupId>
+  <artifactId>my_spring</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>my_spring</name>
+  <description>Template Spring Boot application using my_spring_maven</description>
+
+  <!-- このプロジェクト固有の property があればここに -->
+  <properties></properties>
+
+  <!-- このプロジェクト固有で追加したい依存だけを書く（共通スタータは親で定義済み） -->
+  <dependencies>
+    <!-- 例：プロジェクト専用のライブラリがあればここに追記 -->
+  </dependencies>
+
+  <build>
+    <plugins>
+      <!-- Spring Boot 起動用プラグイン（バージョンは親の spring-boot.version を利用） -->
+      <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+        <version>${spring-boot.version}</version>
+      </plugin>
+    </plugins>
+  </build>
+
+</project>
